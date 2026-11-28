@@ -1,2 +1,2 @@
 [windows]
-192.168.1.26 ansible_port=5985 ansible_connection=winrm ansible_user=user ansible_password=Range@4208 ansible_winrm_transport=ntlm
+192.168.1.26 ansible_port=5985 ansible_connection=winrm ansible_user=user ansible_password=Dummy_Password ansible_winrm_transport=ntlm
